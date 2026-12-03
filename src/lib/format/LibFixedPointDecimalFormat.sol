@@ -40,7 +40,7 @@ library LibFixedPointDecimalFormat {
                 trailingZeros += 1;
                 divisor *= 10;
             }
-            //slither-disable-end
+            //slither-disable-end divide-before-multiply
 
             assembly ("memory-safe") {
                 // This can't underflow because we're always guaranteed at least
